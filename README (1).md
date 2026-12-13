@@ -6,20 +6,9 @@ Your webcam becomes a mirror. Fog it up, then write on the glass with your finge
 1. Open Claude (claude.ai or Claude Code).
 2. Copy the **whole prompt** below and paste it in.
 3. Wait for Claude to build it, then download the project (unzip it if it's a zip).
-4. Open a terminal in the project folder and run:
-
-   ```
-   python -m http.server 8000
-   ```
-   On Mac or Linux use `python3`. Or just ask Claude: "How do I run this on my computer?"
-5. Open http://localhost:8000 in **Chrome or Edge**, then allow the camera and mic.
+4. Ask Claude: "How do I run this on my computer?"
 
 That's it, you have your own Fog Mirror ✨
-
-**Good to know**
-- You need a webcam. A mic is optional.
-- The first load needs internet.
-- Every build comes out a little different. If something doesn't work, tell Claude what happened or paste the error, and ask it to fix it.
 
 ## The prompt
 
